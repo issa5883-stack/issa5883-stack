@@ -1,63 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+Create a professional, modern, clean, and simple GitHub Profile README for me.<br><br>My name is **Issa Elsherife**. I am a **Software Engineering student at Libyan International Medical University (LIMU)** with a **GPA of 3.5**.<br><br>I am interested in **software development, web development, programming, databases, and building practical applications**.<br><br>### Technical Skills<br><br>**Programming Languages**<br><br>* Java<br>* C++<br>* Python<br><br>**Web Development**<br><br>* HTML<br>* CSS<br>* Bootstrap<br>* Laravel<br>* Basic Frontend Development<br><br>**Database**<br><br>* SQL<br><br>**Data & Visualization**<br><br>* Power BI<br><br>I have **basic experience in frontend development**, and I am continuing to improve my skills in web development and software engineering.<br><br>### Experience<br><br>I completed an internship at **Tatweer Research** from **August 2025 to September 2025**.<br><br>During the internship, I:<br><br>* Worked with Python programming.<br>* Built an Amazon sales/data dashboard.<br>* Cleaned and preprocessed the Titanic dataset.<br>* Built an interactive Titanic dashboard using Streamlit.<br>* Created a data cleaning page using Streamlit.<br>* Built a chatbot for Wahda Bank.<br><br>### What I Want the Profile to Communicate<br><br>The profile should present me as a **Software Engineering student who is continuously learning and building projects**.<br><br>Do not make me sound like a senior developer or an expert. Keep the wording realistic and professional.<br><br>### GitHub Profile Style<br><br>I want the README to be:<br><br>* Professional<br>* Simple<br>* Modern<br>* Clean<br>* Easy to read<br>* Not overly decorated<br>* Suitable for recruiters and internship opportunities<br><br>Use a short and strong introduction at the top.<br><br>Include:<br><br>1. A short introduction<br>2. My education and GPA<br>3. My technical skills<br>4. My internship experience<br>5. My current interests<br>6. A simple "Let's Connect" section<br>7. GitHub stats or contribution information only if it makes the profile look better<br><br>Use appropriate GitHub-compatible icons/badges where useful, but **do not overload the profile with badges**.<br><br>Avoid long sections such as "I'm looking for help with..." unless they provide real value.<br><br>Do not include my phone number.<br><br>My contact information:<br><br>* Email: [issaalsherife@gmail.com](mailto:issaalsherife@gmail.com)<br>* LinkedIn: https://www.linkedin.com/in/issa-alsherife-b82a7a384/<br><br>Make the final README in **Markdown**, ready to paste directly into a GitHub profile repository.<br>
 
-I'm **Issa Elsherife**, a motivated Software Engineering student with hands-on experience in Python, Streamlit, and data visualization. I'm passionate about building dashboards, chatbots, and data-driven applications to deliver impactful business solutions.
 
----
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/‏issa Alsherife‏) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:issaalsherife@gmail.com) 
 
-### 🔭 I’m currently working on ...
-*   Exploring new data visualization techniques and tools.
-*   Building more robust and user-friendly data-driven applications.
-
-### 🌱 I’m currently learning ...
-*   Advanced Python concepts for data science and web development.
-*   Deeper insights into machine learning fundamentals.
-
-### 👯 I’m looking to collaborate on ...
-*   Open-source projects related to data science, web development, or automation.
-*   Any exciting projects where my skills in Python, Streamlit, or data visualization can contribute.
-
-### 🤔 I’m looking for help with ...
-*   Expanding my knowledge in cloud platforms (e.g., AWS, Azure, GCP).
-*   Best practices for software deployment and scaling.
-
-### 💬 Ask me about ...
-*   Python programming
-*   Streamlit applications
-*   Data cleaning and preprocessing
-*   Data visualization (Streamlit, Power BI)
-*   Building chatbots
-
-### 📫 How to reach me:
-*   **Email:** [issaalsherife@gmail.com](mailto:issaalsherife@gmail.com)
-*   **LinkedIn:** [Issa Alsherife](https://www.linkedin.com/in/issa-alsherife-b82a7a384/)
-*   **Phone:** +218 92-861-9293
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=issa5883-stack&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=issa5883-stack&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=issa5883-stack&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=issa5883-stack&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### 🛠️ My Skills & Abilities:
-*   **Programming Languages:**
-    *   🐍 Python
-    *   ☕ Java
-    *   ➕ C++
-*   **Data Handling:** Data Cleaning & Preprocessing (Pandas, NumPy)
-*   **Data Visualization:** Streamlit, Power BI
-*   **Problem Solving & Teamwork:** Logical thinking, Problem solving, Work and collaborate with the team
-
----
-
-### 💼 My Experience:
-**Tatweer Research (Internship during studies)** | August 2025 – September 2025
-*   Completed training on the fundamentals of Python programming.
-*   Built an Amazon dashboard that improved data visualization and decision-making processes.
-*   Cleaned and preprocessed the Titanic dataset.
-*   Built an interactive Titanic dashboard using Streamlit.
-*   Built a dedicated data cleaning page for the Titanic dataset using Streamlit.
-*   Built a custom chatbot for Wahda Bank.
-
----
-
-### 🎓 Education:
-**Software Engineering** | Libyan International Medical University – Currently Enrolled (2023 - 2027)
-*   GPA: 3.77
-
----
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
