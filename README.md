@@ -85,6 +85,5 @@ Have a project, an opportunity or a question? Reach me at [issaalsherife@gmail.c
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=issa5883-stack&style=flat&color=2C5364)
 
 </div>
